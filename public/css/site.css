@@ -1066,3 +1066,72 @@ body {
     font-size: 6rem;
   }
 }
+
+/* ---------- アクセスページ ---------- */
+.map-card {
+  padding: 0;
+  overflow: hidden;
+}
+
+.map-embed {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  background: var(--border);
+}
+
+.map-embed iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+.map-info {
+  padding: 0.25rem 1.25rem;
+}
+
+.route-list {
+  display: grid;
+  gap: 1rem;
+}
+
+.route-list .card + .card {
+  margin-top: 0;
+}
+
+.route-line {
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--text-muted);
+}
+
+.route-station {
+  font-size: 1.2rem;
+  font-weight: 700;
+  margin-top: 0.15rem;
+}
+
+.route-time {
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--brand);
+  margin: 0.2rem 0 0.9rem;
+}
+
+.route-btn {
+  width: 100%;
+}
+
+.route-note {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  margin-top: 0.75rem;
+}
+
+@media (min-width: 640px) {
+  .route-list {
+    grid-template-columns: 1fr 1fr;
+  }
+}
