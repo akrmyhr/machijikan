@@ -190,6 +190,41 @@ body {
   margin-bottom: 0.5rem;
 }
 
+/* ---------- トップページの導入文 ----------
+   検索結果から来た人に「どこの何科の医院か」を最初に伝える部分。
+   待ち人数を画面下に押しやらないよう、意図的に小さくまとめている。 */
+.site-lede {
+  margin-bottom: 1.75rem;
+}
+
+.lede-title {
+  font-size: 1.05rem;
+  font-weight: 700;
+  line-height: 1.6;
+  letter-spacing: 0.02em;
+  color: var(--text-muted);
+  margin-bottom: 0.5rem;
+}
+
+.lede-name {
+  display: inline-block;
+  font-size: 1.75rem;
+  letter-spacing: 0.08em;
+  color: var(--text);
+  margin-top: 0.1rem;
+}
+
+.lede-text {
+  font-size: 0.95rem;
+  line-height: 1.85;
+  color: var(--text-muted);
+}
+
+.lede-text strong {
+  font-weight: 700;
+  color: var(--brand);
+}
+
 .page-lead {
   color: var(--text-muted);
   font-size: 0.95rem;

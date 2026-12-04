@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>OGP画像のもと | 宮平医院</title>
+  <!--
+    LINEやSNSでホームページが共有されたときに表示されるカード画像
+    （public/images/ogp.png）のもとになるファイル。
+
+    画像を作り直すときは、このページを 1200×630 ピクセルで
+    スクリーンショットして public/images/ogp.png に保存する。
+    住所・電話番号・診療時間を変えたときは、ここも直すこと。
+  -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700;900&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --brand: #0e7490;
+      --text: #16323f;
+      --text-muted: #5b7180;
+      --border: #dde5ea;
+    }
+
+    body {
+      font-family: 'Noto Sans JP', -apple-system, BlinkMacSystemFont, 'Hiragino Sans', 'Yu Gothic', sans-serif;
+      background: #fff;
+    }
+
+    .ogp {
+      width: 1200px;
+      height: 630px;
+      background: #fff;
+      color: var(--text);
+      padding: 76px 84px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      position: relative;
+      overflow: hidden;
+    }
+
+    /* 上端のブランドバー */
+    .ogp::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      height: 18px;
+      background: var(--brand);
+    }
+
+    .head {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+    }
+
+    .mark {
+      width: 104px;
+      height: 104px;
+      color: var(--brand);
+      flex-shrink: 0;
+    }
+
+    .mark svg { width: 100%; height: 100%; display: block; }
+
+    .name {
+      font-size: 86px;
+      font-weight: 900;
+      letter-spacing: 0.06em;
+      line-height: 1.1;
+    }
+
+    .dept {
+      display: inline-block;
+      margin-top: 14px;
+      font-size: 30px;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      color: #fff;
+      background: var(--brand);
+      border-radius: 8px;
+      padding: 7px 22px;
+    }
+
+    .place {
+      font-size: 38px;
+      font-weight: 700;
+      line-height: 1.5;
+      letter-spacing: 0.02em;
+      position: relative;
+      z-index: 1;
+    }
+
+    .place .station {
+      display: block;
+      font-size: 29px;
+      font-weight: 400;
+      color: var(--text-muted);
+      margin-top: 10px;
+      letter-spacing: 0.04em;
+    }
+
+    .foot {
+      border-top: 3px solid var(--border);
+      padding-top: 26px;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 40px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .hours-label,
+    .tel-label {
+      font-size: 20px;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      color: var(--text-muted);
+      margin-bottom: 6px;
+    }
+
+    .hours {
+      font-size: 30px;
+      font-weight: 700;
+      line-height: 1.5;
+    }
+
+    .hours span {
+      display: block;
+      font-size: 21px;
+      font-weight: 400;
+      color: var(--text-muted);
+      margin-top: 4px;
+    }
+
+    .tel {
+      text-align: right;
+      flex-shrink: 0;
+    }
+
+    .tel-number {
+      font-size: 48px;
+      font-weight: 900;
+      color: var(--brand);
+      letter-spacing: 0.02em;
+      line-height: 1.2;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="ogp">
+
+    <div>
+      <div class="head">
+        <span class="mark">
+          <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <rect x="1.25" y="1.25" width="37.5" height="37.5" rx="10" stroke="currentColor" stroke-width="2.5"/>
+            <path d="M20 11v18M11 20h18" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/>
+          </svg>
+        </span>
+        <div>
+          <p class="name">宮平医院</p>
+          <p class="dept">小 児 科 ・ 内 科</p>
+        </div>
+      </div>
+    </div>
+
+    <p class="place">
+      東京都品川区西五反田4-22-3
+      <span class="station">東急目黒線　不動前駅 徒歩9分／武蔵小山駅 徒歩11分</span>
+    </p>
+
+    <div class="foot">
+      <div>
+        <p class="hours-label">診 療 時 間</p>
+        <p class="hours">
+          10:00〜13:00／17:00〜19:00
+          <span>休診日　木曜午前・土曜午後・日曜・祝日</span>
+        </p>
+      </div>
+      <div class="tel">
+        <p class="tel-label">お問い合わせ</p>
+        <p class="tel-number">03-3491-0366</p>
+      </div>
+    </div>
+
+  </div>
+
+</body>
+</html>
