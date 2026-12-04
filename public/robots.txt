@@ -1,0 +1,14 @@
+# 宮平医院 ホームページ
+#
+# スタッフページ・印刷用ポスター・操作ガイドは検索結果に出したくないが、
+# ここで Disallow にすると Google がページを読めず、ページ内の noindex 指定も
+# 読めなくなってしまう。そのため各ページ側に noindex を書き、ここでは
+# クロール自体は許可している。
+
+User-agent: *
+Allow: /
+
+# APIはクロールしても意味がない
+Disallow: /api/
+
+Sitemap: https://miyahira-iin.onrender.com/sitemap.xml

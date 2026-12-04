@@ -3,9 +3,23 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-  <meta name="description" content="東京都品川区西五反田の宮平医院（小児科・内科）。ただいまの待ち人数、診療時間、お知らせ、予防接種・健診のご案内。">
+  <meta name="description" content="東京都品川区西五反田の小児科・内科クリニック。東急目黒線 不動前駅から徒歩9分、武蔵小山駅から徒歩11分。お子さまから大人の方まで、地域のかかりつけ医として診療しています。ただいまの待ち人数をホームページで確認できます。">
   <meta name="theme-color" content="#ffffff">
-  <title>宮平医院 | 小児科・内科</title>
+  <title>宮平医院｜不動前・武蔵小山の小児科・内科（品川区西五反田）</title>
+  <link rel="canonical" href="https://miyahira-iin.onrender.com/">
+
+  <!-- LINEやSNSで共有されたときに表示される情報 -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="宮平医院">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="og:title" content="宮平医院｜不動前・武蔵小山の小児科・内科（品川区西五反田）">
+  <meta property="og:description" content="東京都品川区西五反田の小児科・内科クリニック。東急目黒線 不動前駅から徒歩9分、武蔵小山駅から徒歩11分。お子さまから大人の方まで、地域のかかりつけ医として診療しています。">
+  <meta property="og:url" content="https://miyahira-iin.onrender.com/">
+  <meta property="og:image" content="https://miyahira-iin.onrender.com/images/ogp.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+
   <link rel="manifest" href="/manifest.json">
   <link rel="icon" href="/icons/icon-192.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/icons/icon-192.svg">
@@ -13,6 +27,84 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/css/site.css">
+
+  <!-- ============================================================
+       構造化データ（JSON-LD）
+       Googleに「ここは品川区西五反田の小児科・内科クリニックで、
+       診療時間はこうで、電話番号はこれ」と機械が読める形で伝えるもの。
+       住所・電話・診療時間を変更したときは、ページ本文とあわせて
+       ここも必ず直すこと。食い違うと検索エンジンの信頼を損なう。
+       ============================================================ -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "MedicalClinic",
+        "@id": "https://miyahira-iin.onrender.com/#clinic",
+        "name": "宮平医院",
+        "url": "https://miyahira-iin.onrender.com/",
+        "telephone": "+81-3-3491-0366",
+        "image": "https://miyahira-iin.onrender.com/images/ogp.png",
+        "description": "東京都品川区西五反田の小児科・内科クリニック。東急目黒線 不動前駅から徒歩9分、武蔵小山駅から徒歩11分。お子さまから大人の方まで、地域のかかりつけ医として診療しています。",
+        "medicalSpecialty": ["Pediatric", "InternalMedicine"],
+        "isAcceptingNewPatients": true,
+        "currenciesAccepted": "JPY",
+        "address": {
+          "@type": "PostalAddress",
+          "postalCode": "141-0031",
+          "addressRegion": "東京都",
+          "addressLocality": "品川区",
+          "streetAddress": "西五反田4-22-3",
+          "addressCountry": "JP"
+        },
+        "hasMap": "https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%93%81%E5%B7%9D%E5%8C%BA%E8%A5%BF%E4%BA%94%E5%8F%8D%E7%94%B04-22-3",
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Friday", "Saturday"],
+            "opens": "10:00",
+            "closes": "13:00"
+          },
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+            "opens": "17:00",
+            "closes": "19:00"
+          }
+        ],
+        "availableService": [
+          { "@type": "MedicalProcedure", "name": "小児科診療" },
+          { "@type": "MedicalProcedure", "name": "内科診療" },
+          { "@type": "MedicalProcedure", "name": "予防接種（インフルエンザ・新型コロナ・定期接種）" },
+          { "@type": "MedicalProcedure", "name": "乳幼児健診（6〜7か月児・9〜10か月児）" },
+          { "@type": "MedicalProcedure", "name": "特定健診（国保基本健診）・各種がん検診" }
+        ],
+        "sameAs": [
+          "https://doctorsfile.jp/h/23979/",
+          "https://medicaldoc.jp/clinic/218314/"
+        ]
+      },
+      {
+        "@type": "Physician",
+        "@id": "https://miyahira-iin.onrender.com/doctor.html#director",
+        "name": "宮平 憲",
+        "jobTitle": "院長",
+        "url": "https://miyahira-iin.onrender.com/doctor.html",
+        "medicalSpecialty": "Pediatric",
+        "worksFor": { "@id": "https://miyahira-iin.onrender.com/#clinic" }
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://miyahira-iin.onrender.com/#website",
+        "url": "https://miyahira-iin.onrender.com/",
+        "name": "宮平医院",
+        "inLanguage": "ja",
+        "publisher": { "@id": "https://miyahira-iin.onrender.com/#clinic" }
+      }
+    ]
+  }
+  </script>
 </head>
 <body>
 
@@ -54,9 +146,22 @@
       <p id="notice-text"></p>
     </div>
 
+    <!-- サイトの見出し。検索結果でどんな医院かが伝わるよう、
+         診療科と地域名を含めた一文をここに置いている。 -->
+    <section class="site-lede">
+      <h1 class="lede-title">
+        品川区西五反田の小児科・内科<br>
+        <span class="lede-name">宮平医院</span>
+      </h1>
+      <p class="lede-text">
+        東急目黒線 <strong>不動前駅から徒歩9分</strong>、<strong>武蔵小山駅から徒歩11分</strong>の、地域のかかりつけクリニックです。
+        お子さまから大人の方まで、急な発熱・風邪などの診療から、予防接種・健診までお受けしています。
+      </p>
+    </section>
+
     <!-- 待ち人数 -->
     <section class="section" aria-labelledby="wait-heading">
-      <h1 class="section-title" id="wait-heading">ただいまの受付状況</h1>
+      <h2 class="section-title" id="wait-heading">ただいまの受付状況</h2>
       <div class="wait-card">
         <span class="status-pill is-closed" id="status-pill">受付時間外</span>
 
@@ -186,7 +291,25 @@
           </div>
           <div class="info-row">
             <dt>所在地</dt>
-            <dd>東京都品川区西五反田4-22-3</dd>
+            <dd>
+              東京都品川区西五反田4-22-3
+              <span class="ext-links">
+                <a class="ext-link" href="https://www.google.com/maps/search/?api=1&amp;query=%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%93%81%E5%B7%9D%E5%8C%BA%E8%A5%BF%E4%BA%94%E5%8F%8D%E7%94%B04-22-3" target="_blank" rel="noopener">
+                  Googleマップで経路を見る
+                  <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14 21 3"
+                      stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </a>
+              </span>
+            </dd>
+          </div>
+          <div class="info-row">
+            <dt>最寄駅</dt>
+            <dd>
+              東急目黒線　不動前駅から徒歩9分（約600m）<br>
+              東急目黒線　武蔵小山駅から徒歩11分（約800m）
+            </dd>
           </div>
           <div class="info-row">
             <dt>電話番号</dt>
@@ -223,7 +346,7 @@
     <!-- Medical DOC バナー -->
     <section class="section">
       <a class="pr-banner" href="https://medicaldoc.jp/clinic/218314/" target="_blank" rel="noopener">
-        <img src="/images/medicaldoc-banner.jpg" width="1240" height="387"
+        <img src="/images/medicaldoc-banner.jpg" width="1240" height="387" loading="lazy" decoding="async"
           alt="Medical DOCに当院の情報を掲載しています（外部サイトが開きます）">
       </a>
     </section>
@@ -235,6 +358,7 @@
       <p class="footer-name">宮平医院</p>
       <p>小児科・内科</p>
       <p>東京都品川区西五反田4-22-3</p>
+      <p>東急目黒線　不動前駅 徒歩9分／武蔵小山駅 徒歩11分</p>
       <p>電話　<a href="tel:0334910366">03-3491-0366</a></p>
       <p>診療時間　10:00〜13:00／17:00〜19:00</p>
       <p>休診日　木曜午前・土曜午後・日曜・祝日</p>
